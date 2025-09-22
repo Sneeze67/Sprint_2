@@ -16,8 +16,8 @@ class EmployeeSalary:
             return cls(name,hours,rest_days,f"{name}@email.com")
         return cls(name, hours, rest_days, email)
     @classmethod
-    def set_hourly_payment(cls):
-        cls.hourly_payment += 100
+    def set_hourly_payment(cls, changed_payment):
+        cls.hourly_payment = changed_payment
     def salary(self):
         salary = self.hours * self.hourly_payment
         return salary
